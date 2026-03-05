@@ -40,7 +40,7 @@ public class loginHttpServelt{
             PreparedStatement stmt = con.prepareStatement(sql);
             stmt.setString(1, usuario);
             stmt.setString(2, senha);
-            
+              
             ResultSet rs = stmt.executeQuery();
             
             if(rs.next()){

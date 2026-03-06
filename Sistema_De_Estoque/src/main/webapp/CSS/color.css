@@ -19,3 +19,8 @@
 }
 
 
+#tabelaEstoque th{
+    background-color: var(--primary-medium);
+    color: var(--white);
+        font-weight: bold;
+}
